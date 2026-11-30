@@ -1,7 +1,6 @@
 {
     "userspace_version": "1.0",
     "build_targets": [
-        ["bastardkb/charybdis/4x6", "otto"],
         ["bastardkb/dilemma/3x5_3_trackball", "otto_dilemma"]
     ]
 }
