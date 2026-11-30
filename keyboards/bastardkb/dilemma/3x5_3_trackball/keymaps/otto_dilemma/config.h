@@ -29,6 +29,11 @@
 #endif
 #define AUTO_MOUSE_DEFAULT_LAYER 4
 
+#ifdef AUTO_MOUSE_TIME
+#undef AUTO_MOUSE_TIME
+#endif
+#define AUTO_MOUSE_TIME 100
+
 #ifdef LED_DPI_INDICATOR_INDEX
 #undef LED_DPI_INDICATOR_INDEX
 #endif
