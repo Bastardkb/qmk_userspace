@@ -1,0 +1,9 @@
+{
+    "modules": [
+        "bastardkb/bk_coach",
+        "bastardkb/bk_radimenu",
+        "bastardkb/bk_pointing_device",
+        "bastardkb/bk_sync_guard",
+        "bastardkb/argos"
+    ]
+}
